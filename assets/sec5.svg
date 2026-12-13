@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120">
+<style>.l{font:bold 12px 'Courier New',Courier,monospace;letter-spacing:3px;fill:#b388ff}.t{font:900 44px 'Arial Black','Helvetica Neue',Arial,sans-serif;fill:#f3f1ec;letter-spacing:-.5px}
+.o{fill:#b388ff}.ln{stroke:#b388ff;stroke-width:2;stroke-dasharray:900;stroke-dashoffset:900;animation:d 1.6s ease-out forwards}@keyframes d{to{stroke-dashoffset:0}}
+.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+.g{animation:g 6s infinite}@keyframes g{0%,92%,100%{transform:none}93%{transform:translate(-3px,0)}94%{transform:translate(3px,0)}95%{transform:none}}</style>
+<rect width="900" height="120" fill="#070707" rx="10"/>
+<text x="24" y="34" class="l">SEC.05 // CONTRIBUTION GRID<tspan class="c"> _</tspan></text>
+<g class="g"><text x="22" y="88" class="t">COMMIT <tspan class="o">HISTORY.</tspan></text></g>
+<line x1="24" y1="104" x2="876" y2="104" class="ln"/>
+</svg>
