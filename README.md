@@ -53,7 +53,7 @@
 
 `01 // MEDICAL IMAGING · CNN`
 ### [Skin Cancer Detection](https://github.com/keshav2811/skin-cancer-detection)
-A CNN that classifies dermatoscopic images from the **HAM10000** dataset (10,015 images) into **7 skin-lesion types**. An audit found that oversampling before the train/test split had put copies of **93% of test images** into training, inflating accuracy, so the repo now includes a **leak-free pipeline** (lesion-level split, balanced accuracy, melanoma recall).
+A CNN that classifies dermatoscopic images from the **HAM10000** dataset (10,015 images) into **7 skin-lesion types**. An audit found that oversampling before the train/test split had put copies of **93% of test images** into training, inflating accuracy, so the repo now includes a **leak-free pipeline** (lesion-level split). Retrained on a Kaggle T4, it scores an honest **~60% balanced accuracy over 7 classes** and **68–76% melanoma recall** on lesions it has never seen.
 
 `Python` `TensorFlow` `Keras` `Pandas` `Seaborn`
 
@@ -66,7 +66,7 @@ A CNN that classifies dermatoscopic images from the **HAM10000** dataset (10,015
 
 `02 // COMPUTER VISION · TRANSFER LEARNING`
 ### [Wildlife Species ID](https://github.com/keshav2811/wildlife-species-id)
-Identifies animal species from photos using a **pretrained ResNet50** fine-tuned in **PyTorch**, with **Albumentations** augmentation, a prediction script and a **Streamlit** app, built for biodiversity monitoring.
+Identifies animal species from photos using a **pretrained ResNet50** fine-tuned in **PyTorch**, with **Albumentations** augmentation, a prediction script and a **Streamlit** app, built for biodiversity monitoring. Trained on a Kaggle T4, it scores **100% on the 128-image held-out test set** (6 bird species), with an MD5 check confirming no image is shared between splits.
 
 `PyTorch` `ResNet50` `Albumentations` `OpenCV` `Streamlit`
 
