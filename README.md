@@ -53,7 +53,7 @@
 
 `01 // MEDICAL IMAGING · CNN`
 ### [Skin Cancer Detection](https://github.com/keshav2811/skin-cancer-detection)
-A CNN that classifies dermatoscopic images from the **HAM10000** dataset (10,015 images) into **7 skin-lesion types**, built with batch normalization and dropout. Reached **96% accuracy** on the test set. Comes with a full project report and research paper.
+A CNN that classifies dermatoscopic images from the **HAM10000** dataset (10,015 images) into **7 skin-lesion types**. An audit found that oversampling before the train/test split had put copies of **93% of test images** into training, inflating accuracy, so the repo now includes a **leak-free pipeline** (lesion-level split, balanced accuracy, melanoma recall).
 
 `Python` `TensorFlow` `Keras` `Pandas` `Seaborn`
 
