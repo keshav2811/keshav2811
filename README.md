@@ -94,7 +94,7 @@ Assigns ICU beds to patients by scoring priority with **fuzzy logic** and search
 
 `04 // DEEP LEARNING · WEB APP`
 ### [Digit Recognizer](https://github.com/keshav2811/Digit-Recognizer)
-A CNN trained on **70,000 MNIST** handwritten digits that reaches **~99% test accuracy**, served in a **Streamlit** app where you upload an image and get the digit back.
+A CNN trained on **70,000 MNIST** handwritten digits that scores **98.81% on the held-out test set** (measured automatically by GitHub Actions), served in a **Streamlit** app that converts any upload to MNIST format before predicting.
 
 `TensorFlow` `Keras` `CNN` `Streamlit`
 
